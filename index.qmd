@@ -6,3 +6,11 @@ title: Notas de Aula - Redes Neurais e IA
 Seja bem vindo!
 
 Notas de aula sobre Redes Neurais, IA e Machine Learning.
+
+
+Tópicos:
+
+- Breve histórico e reflexões
+- Machine Learning
+
+Vou adicionando mais notas ao longo do tempo, fique ligado!
