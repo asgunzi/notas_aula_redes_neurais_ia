@@ -31,7 +31,11 @@ website:
 
         - section: "Livros"
           contents:
+            - href: livro_hassabis.qmd
+            - href: livro_nvidia.qmd
             - href: livro_cointeligencia.qmd
+            - href: livro_why_machines.qmd
+            
 
 
 

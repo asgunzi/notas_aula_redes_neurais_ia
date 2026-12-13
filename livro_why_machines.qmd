@@ -1,0 +1,21 @@
+---
+title: Why Machines Learn
+---
+# Recomendação de livro: “Why Machines Learn”
+
+**Subtítulo:** The Elegant Math Behind Modern AI, por Anil Ananthaswamy.
+
+Os livros sobre Inteligência Artificial seguem dois caminhos: ou focam na história, sem colocar fórmula alguma, ou focam nas fórmulas, sem contexto algum.
+
+![](./images/why-machines-learn-arnaldo-gunzi.jpeg)
+
+O livro “Why Machines Learn” é diferente por mesclar o melhor dos dois mundos: vai narrando a história da IA, desde o perceptron de McCulloch e Pitts até as redes neurais profundas dos dias atuais, enquanto explica os fundamentos essenciais envolvidos: vetores, álgebra linear, cálculo, otimização, probabilidades.
+
+Sabe aquelas cadeiras “inúteis” do início de uma faculdade em Exatas? Elas estão nas fundações das fundações de toda a IA moderna. São blocos de construção que, empilhados, resultam nas aplicações complexas que vemos hoje. Sempre digo: tenha fundações fortes!
+
+Por que ler? Para profissionais de #Analytics e #DataScience, este livro é um tesouro. Ele oferece uma compreensão equilibrada da história e da #Matemática por trás da IA moderna.
+
+Este livro poderia facilmente ser a base de um semestre inteiro de curso!
+
+**Link da Amazon:** https://amzn.to/3MWr3dE
+
