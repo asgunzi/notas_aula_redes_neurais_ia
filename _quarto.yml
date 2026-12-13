@@ -18,14 +18,21 @@ website:
         - section: "Introdução"
           contents:
             - href: inverno_primavera.qmd
+
         - section: "Histórico"
           contents:
             - href: mechanical_turk.qmd
+            - href: historia_overfitting.qmd
           
         - section: "Machine Learning"
           contents:
             - href: entropia.qmd
             - href: cross_entropy.qmd
+
+        - section: "Livros"
+          contents:
+            - href: livro_cointeligencia.qmd
+
 
 
   navbar:
