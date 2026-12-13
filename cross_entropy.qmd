@@ -1,0 +1,82 @@
+---
+title: O que é cross-entropy?
+---
+
+
+## O que é cross-entropy?
+
+A Cross-entropy (ou entropia cruzada) é utilizada primariamente no contexto de Machine Learning. É uma dar formas de medir o quão bom é o modelo.
+
+A entropia cruzada serve para avaliar o quão boas são as probabilidades que o modelo atribuiu aos resultados, versus resultados observados.
+
+Exemplo prático. Digamos que um modelo prevê as seguintes probabilidades a cada resultado de entrega. Temos a coluna da frequência real p e da probabilidade prevista q.
+
+
+![](./images/tabela_1.png)
+
+
+Como você calcularia a diferença entre o previsto e o real? Como transformar este resultado em um número simples e compreensível?
+
+Pare a leitura e tente formular uma resposta.
+
+
+Voltando, a entropia cruzada é uma forma de fazer isso.
+
+Note que não importa qual o modelo empregado, pode ser machine learning, seja uma análise estatística. A métrica vale tanto para modelos de machine learning quanto para análises estatísticas, desde que a saída seja um conjunto de probabilidades associadas a categorias.
+
+Intuitivamente, imagine que um modelo atribui 20% de chance de haver um gatinho em cada foto de um grupo. Se 90% dessas fotos de fato mostram gatinhos, o modelo está subestimando essa probabilidade. A fórmula tem que capturar essa diferença.
+
+
+## Fórmula
+
+A fórmula da entropia cruzada é a mostrada abaixo, onde p é a distribuição de referência e q é a distribuição prevista pelo modelo:
+
+![](./images/x_entropy.png)
+
+
+
+
+É “cruzada” porque junta as probabilidades previstas e modeladas. E “entropia” porque é exatamente a mesma estrutura da fórmula que calcula a entropia de um sistema.
+
+Outra característica é a de que o valor final não é uma probabilidade. Não se limita a 0 e 1, na verdade, não tem um valor máximo.
+
+No nosso caso, quanto menor a entropia cruzada, melhor. Ela é uma medida de perda.
+
+Sendo assim, a fim de saber se o valor está bom ou ruim, temos que comparar com um modelo de referência, por exemplo, um modelo mais simples, ou o mesmo modelo antes de modificações de parâmetros.
+
+
+## Interpretação
+
+A entropia é uma medida de quão “bagunçado” é o sistema. Quanto maior o valor, mais caótico. Outra forma de ver é como uma medida de “surpresa”: quanto maior, mais surpreendido estou. Ou seja, se eu esperava um comportamento que lembrava uma gaussiana mas veio uma exponencial, sou mais surpreendido e a entropia será maior.
+
+E a entropia cruzada usa um misto das probabilidades do modelo e das frequências reais para calcular a surpresa e tirar a média.
+
+
+## Exemplos
+
+A entropia cruzada da primeira tabela mostrada é de 0,87.
+
+![](./images/tabela_1_resposta.png)
+
+
+
+
+Entropia cruzada = - 0,2 * Ln(0,1) - 0,7 * Ln(0,85) -0,1 * Ln(0,05)
+
+(faça as contas, só dá para entender se metermos a mão na massa)
+
+Já para uma frequência real totalmente diferente do modelo, dará um valor de 2,31 (note que é maior do que o valor anterior, indicando o aumento de entropia ou surpresa em relação ao esperado).
+
+![](./images/tabela_2.png)
+
+
+
+
+## Conclusões
+
+O cross entropy é um conceito que ficou popular por ser conveniente no treinamento de modelos de machine learning, e é importante conhecer um pouco, pelo menos, dos seus conceitos.
+
+Como ocorre em tudo na vida, não é o único jeito de resolver o problema. Há métodos alternativos. Alguns exemplos seriam comparar direto as diferenças entre p e q, ou comparar somente os top k. Conforme os modelos e tecnologias avançam, também há métricas mais convenientes e que se popularizam pelo uso.
+
+Para a entropia cruzada, o erro mais caro é tratar como improvável aquilo que acontece com frequência.
+

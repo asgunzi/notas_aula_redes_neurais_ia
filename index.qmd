@@ -1,0 +1,8 @@
+---
+title: Notas de Aula - Redes Neurais e IA
+
+---
+
+Seja bem vindo!
+
+Notas de aula sobre Redes Neurais, IA e Machine Learning.

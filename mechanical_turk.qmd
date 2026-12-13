@@ -1,0 +1,57 @@
+---
+title: A artificial inteligência artificial
+---
+
+#A artificial inteligência artificial
+
+A história da inteligência artificial tem alguns marcos importantes. Um deles é em 1996, quando o computador **“Deep Blue”** da IBM venceu o grande campeão mundial de xadrez, Garry Kasparov, considerado um dos melhores jogadores de todos os tempos.
+
+![](./images/garry-kasparov-deep-blue-ibm.jpg)
+
+Mas, há tempos, a inteligência artificial fascina os seres humanos. Seremos sobrepujados por máquinas e algoritmos? A Skynet vai nos dominar? As leis da robótica de Asimov serão suficientes para nos proteger?
+
+
+![](./images/kasparovbeatsdeepblue.png)
+
+
+O Deep Blue não foi a primeira tentativa de criar uma IA de xadrez. Há outro marco histórico, de mais de 200 anos atrás: o **Turco Mecânico**.
+
+## O Turco Mecânico
+
+O Turco Mecânico é um dispositivo automático para jogar xadrez, inventado em 1770 pelo húngaro Wolfgang von Kempelen. É um Deep Blue mecânico.
+
+O Turco Mecânico fez vários tours pela Europa, derrotando vários jogadores (humanos) experientes e performando outros malabarismos enxadrísticos, como o *“tour do cavalo”* – percorrer todas as casas do tabuleiro com um cavalo, sem repetir posição. Durou mais de 80 anos. Realmente, impressiona ver o interior do dispositivo.
+
+![](./images/562px-kempelen_chess1.jpg)
+
+O único problema é que a inteligência artificial era *fake*, de mentirinha... Esta tinha na realidade uma pessoa, habilidosa em xadrez, escondida no interior do equipamento. Era uma inteligência artificial *artificial*. Era tipo um truque de mágica, um ilusionismo barato.
+
+![](./images/mturk-s.jpg)
+
+
+## O Turco Mecânico da Amazon
+
+Duzentos anos depois, e inspirado pelo Turco Mecânico original, a Amazon criou um serviço chamado **Amazon Mechanical Turk** (doravante AMT).
+
+A ideia é focar em problemas difíceis de serem resolvidos por computadores, como transcrever discursos, reconhecer caracteres ambíguos, encontrar humanos em vídeos, reconhecer letra de médico em receitas…
+
+![](./images/amazon-mechanical-turk.png)
+
+A AMT divide esses problemas em pedacinhos e disponibiliza cada pedacinho ao mercado (pessoas comuns como nós). Essas pessoas gastam o seu tempo, digamos alguns minutos, para ler o problema, resolver e enviar o resultado para a AMT. Desta forma, é bom para quem quer a análise humana do trabalho, e para as pessoas, que podem trabalhar de qualquer lugar do mundo, em horas vagas, e receber uma fração de dólares pelo trabalho (não espere que seja um trabalho bem remunerado).
+
+Para minimizar erros, imagino que a AMT faça o trabalho com redundância, digamos mande o mesmo pedacinho de trabalho para duas ou três pessoas confirmarem. E também, imagino que a AMT premie os humanos que trabalham consistentemente bem, e expulse quem performa mal.
+
+Note que o AMT é uma fonte poderosa para treinamento de uma inteligência artificial de verdade. Uma rede neural para reconhecer objetos em imagens precisa de:
+
+* Um banco de dados imenso, digamos 10 milhões de imagens;
+* Classificação correta das imagens deste banco de dados: isto é um gatinho, isto é um carro, etc.
+
+Rotular 10 milhões de imagens é um processo chato, lento e caro, mas isto vai ajudar a melhorar os sistemas de reconhecimento futuros. Da mesma forma, a transcrição de linguagem falada vai ajudar a treinar a IA que vai fazer isto automaticamente no futuro.
+
+Os turcos mecânicos do mundo de hoje ajudam nisto: a criar as bases de dados para possibilitar os *Deep Blues* de amanhã.
+
+## Links
+
+* [The Turk – Wikipedia](https://en.wikipedia.org/wiki/The_Turk)
+* [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome)
+

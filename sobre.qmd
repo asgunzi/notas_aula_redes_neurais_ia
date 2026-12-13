@@ -1,0 +1,20 @@
+---
+title: Sobre
+---
+
+
+Arnaldo Gunzi
+
+
+![](./images/arnaldo_pomi.jpg)
+
+Minha missão: traduzir Matemática Avançada + Dados + Conhecimento do Negócio em valor real por meio de Pesquisa Operacional, IA e Analytics. Multiplicar o conhecimento através de aulas e posts.
+
+Tenho vasta experiência prática, com 200+ projetos executados: modelos de planejamento florestal, trim de máquina de papel, logística florestal, gêmeo digital da cadeia de abastecimento, forecast de preços e demanda, gestão de estoques, entre outros.
+
+Atuo atacando os problemas mais difíceis das empresas, em termos de otimização, machine learning, IA e pesquisa operacional para logística e supply chain. Minha especialidade é transformar matemática em resultados de negócio.
+
+
+No [Compendium](https://asgunzi.github.io/Compendium/), reúno notas de aula e materiais sobre Pesquisa Operacional, Analytics e IA.
+
+

@@ -1,0 +1,11 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/notas/pesquisa-operacional/index.html",
+      "/notas/estatistica/index.html",
+      "/notas/estatistica-bayesiana/index.html",
+      "/notas/ensemble-methods/index.html"
+    ]
+  }
+]
