@@ -12,5 +12,6 @@ Tópicos:
 
 - Breve histórico e reflexões
 - Machine Learning
+- Livros
 
 Vou adicionando mais notas ao longo do tempo, fique ligado!

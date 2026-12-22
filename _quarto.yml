@@ -12,6 +12,7 @@ website:
     style: "floating"
     background: "#112240"
     foreground: "#e8f0fe"
+    collapse-level: 1
     contents:
         - href: index.qmd
           text: Home
