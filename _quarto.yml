@@ -37,8 +37,11 @@ website:
             - href: livro_cointeligencia.qmd
             - href: livro_why_machines.qmd
             - href: evento_devday2026.qmd
+            - href: livro_superint.qmd
+            - href: livro_kaifu.qmd
+            - href: livro_superpowers.qmd
             
-
+      
 
 
   navbar:
