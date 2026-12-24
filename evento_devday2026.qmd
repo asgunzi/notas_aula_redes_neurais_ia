@@ -1,0 +1,40 @@
+---
+title: OpenAI DevDay 2026
+---
+
+Estive no OpenAI DevDay 2026, que ocorreu em São Paulo.
+
+![](./images/openai.webp)
+
+Pontos que achei muito interessantes:
+
+- Público variado, em geral bem jovem.
+
+- O Brasil é uma das maiores bases de usuários da OpenAI no mundo: o português é o terceiro idioma mais utilizado, são 215 milhões de mensagens por dia e o país é o que mais utiliza a API do ChatGPT.
+    
+- Demonstração ao vivo do Codex, utilizando apenas voz, com resultados impressionantes e rápidos.
+    
+- Demonstração da Decisions API, para identificar se a foto é ou não um hot-dog (vide imagem).
+
+![](./images/decisions_api.jpeg)
+
+
+- Sobre o problema matemático do milênio de Navier-Stokes: foram 10 mil agentes e 2,7 milhões de mensagens. Houve toda uma lógica por trás da orquestração dos agentes e da verificação dos resultados.
+
+![](./images/sites.webp)
+
+- Explicações sobre Dots, Codex Security e outros recursos.
+
+- A cabine de fotos deu uma zoada nas fotos que tirei.
+
+![](./images/arnaldo_gunzi_openai.webp)
+
+
+## Reflexões finais:
+
+Pensar no agente de IA como se fosse um agente humano. E, em algum momento, vamos confiar nele.
+
+Há um paralelo entre a IA e a Revolução Industrial, mas ela se parece mais com o Renascimento, por liberar a capacidade humana de criação!
+
+Agradeço ao time da OpenAI, dos escritórios do Brasil e do exterior, por apresentar os principais avanços dessa tecnologia.
+

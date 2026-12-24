@@ -115,6 +115,30 @@
     ]
   },
   {
+    "objectID": "entropia.html",
+    "href": "entropia.html",
+    "title": "O que é Entropia?",
+    "section": "",
+    "text": "A Entropia é um conceito fascinante. Vamos aprender um pouco mais sobre o tema, no contexto da Teoria da Informação?\nEntropia é uma medida da desordem em um sistema. Desordem mesmo, bagunça.\nImagine um quarto arrumado onde tudo está no seu lugar. Com o tempo, se ninguém arrumar, o quarto tende a ficar bagunçado. Essa tendência natural para a desordem é o que chamamos de entropia.\n\nA desordem, bagunça, têm relação com incerteza.\nNum quarto arrumadinho, eu sei que vou encontrar o caderno na mesa da escrivaninha e a calculadora na primeira gaveta. Num quarto todo bagunçado, vai talvez o caderno esteja em cima na gaveta, na mesa, na cama, não sei!\nA beleza é mensurar tudo isso, o que acontece através da fórmula a seguir.\n\\[\nH(X) = -\\sum_{i=1}^{n} p(x_i)\\log_b(p(x_i))\n\\]\nonde:\nH(X) é a entropia da variável aleatória X,\np(xi) é a probabilidade do evento xi,\nlog é o logaritmo na base p (geralmente base 2, resultando em entropia medida em bits).\nVamos fazer um exemplo. No caso do quarto arrumado, vamos ter 100% de certeza de que o caderno estará na mesa da escrivaninha. A entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nPorque o logaritmo de 1 é igual a zero, ou seja, 2^0 = 1.\nA entropia é igual a zero porque tenho certeza de que vou encontrar o caderno lá. Incerteza zero, desordem zero.\nAgora, se o caderno tiver 50% de chance de estar na mesa e 50% de chance de estar na gaveta, a entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nA entropia é igual a 1, que é maior do que tínhamos na situação anterior (zero).\nE daí também notamos para que serve o sinal negativo. Como estamos fazendo log de um número entre 0 e 1 (pois é uma probabilidade), o valor resultante será negativo. E o sinal de menos é para transformar em positivo.\nAgora, se o caderno tiver 25% de chance de estar na mesa e 25% de chance de estar na gaveta, 25% de estar no guarda-roupas e 25% de estar na estante, a entropia será:\n\\[\nH = 4*-0.25*\\log_2(0.25) = 4*0.25*2 = 2\n\\]\nAssim, a entropia é igual a 2.\nComo utilizamos log base 2, a medida da incerteza é em bits. Isso é válido principalmente no contexto de comunicação.\nUm bit assume valor 0 ou 1. É a quantidade de informação necessária para distinguir entre duas possibilidades. Imagine que vou enviar uma mensagem através de um canal ruidoso, vou precisar de mais bits para compensar essa incerteza.\nA entropia não tem um limite máximo de 1, pode assumir qualquer valor positivo. Porque captura a noção de bits (informação) capaz de ser transmitida.\nA entropia da informação é fundamental em áreas como compressão de dados, criptografia e teoria da comunicação.\nQuanto mais imprevisível é uma mensagem, maior é a sua entropia.\nO ruído branco (como os chuviscos de uma TV sintonizada em canal nenhum) é a máxima transmissão de informação. Já uma tela com uma imagem pausada transmite zero informação nova, porque temos correlação = 1 entre o que temos atualmente e o que teremos daqui a um instante de tempo.\nPois bem, senhores, esta é a entropia, que faz parte e muito de nossas vidas!",
+    "crumbs": [
+      "Início",
+      "Machine Learning",
+      "O que é Entropia?"
+    ]
+  },
+  {
+    "objectID": "entropia.html#o-que-é-entropia",
+    "href": "entropia.html#o-que-é-entropia",
+    "title": "O que é Entropia?",
+    "section": "",
+    "text": "A Entropia é um conceito fascinante. Vamos aprender um pouco mais sobre o tema, no contexto da Teoria da Informação?\nEntropia é uma medida da desordem em um sistema. Desordem mesmo, bagunça.\nImagine um quarto arrumado onde tudo está no seu lugar. Com o tempo, se ninguém arrumar, o quarto tende a ficar bagunçado. Essa tendência natural para a desordem é o que chamamos de entropia.\n\nA desordem, bagunça, têm relação com incerteza.\nNum quarto arrumadinho, eu sei que vou encontrar o caderno na mesa da escrivaninha e a calculadora na primeira gaveta. Num quarto todo bagunçado, vai talvez o caderno esteja em cima na gaveta, na mesa, na cama, não sei!\nA beleza é mensurar tudo isso, o que acontece através da fórmula a seguir.\n\\[\nH(X) = -\\sum_{i=1}^{n} p(x_i)\\log_b(p(x_i))\n\\]\nonde:\nH(X) é a entropia da variável aleatória X,\np(xi) é a probabilidade do evento xi,\nlog é o logaritmo na base p (geralmente base 2, resultando em entropia medida em bits).\nVamos fazer um exemplo. No caso do quarto arrumado, vamos ter 100% de certeza de que o caderno estará na mesa da escrivaninha. A entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nPorque o logaritmo de 1 é igual a zero, ou seja, 2^0 = 1.\nA entropia é igual a zero porque tenho certeza de que vou encontrar o caderno lá. Incerteza zero, desordem zero.\nAgora, se o caderno tiver 50% de chance de estar na mesa e 50% de chance de estar na gaveta, a entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nA entropia é igual a 1, que é maior do que tínhamos na situação anterior (zero).\nE daí também notamos para que serve o sinal negativo. Como estamos fazendo log de um número entre 0 e 1 (pois é uma probabilidade), o valor resultante será negativo. E o sinal de menos é para transformar em positivo.\nAgora, se o caderno tiver 25% de chance de estar na mesa e 25% de chance de estar na gaveta, 25% de estar no guarda-roupas e 25% de estar na estante, a entropia será:\n\\[\nH = 4*-0.25*\\log_2(0.25) = 4*0.25*2 = 2\n\\]\nAssim, a entropia é igual a 2.\nComo utilizamos log base 2, a medida da incerteza é em bits. Isso é válido principalmente no contexto de comunicação.\nUm bit assume valor 0 ou 1. É a quantidade de informação necessária para distinguir entre duas possibilidades. Imagine que vou enviar uma mensagem através de um canal ruidoso, vou precisar de mais bits para compensar essa incerteza.\nA entropia não tem um limite máximo de 1, pode assumir qualquer valor positivo. Porque captura a noção de bits (informação) capaz de ser transmitida.\nA entropia da informação é fundamental em áreas como compressão de dados, criptografia e teoria da comunicação.\nQuanto mais imprevisível é uma mensagem, maior é a sua entropia.\nO ruído branco (como os chuviscos de uma TV sintonizada em canal nenhum) é a máxima transmissão de informação. Já uma tela com uma imagem pausada transmite zero informação nova, porque temos correlação = 1 entre o que temos atualmente e o que teremos daqui a um instante de tempo.\nPois bem, senhores, esta é a entropia, que faz parte e muito de nossas vidas!",
+    "crumbs": [
+      "Início",
+      "Machine Learning",
+      "O que é Entropia?"
+    ]
+  },
+  {
     "objectID": "cross_entropy.html",
     "href": "cross_entropy.html",
     "title": "O que é cross-entropy?",
@@ -187,27 +211,27 @@
     ]
   },
   {
-    "objectID": "entropia.html",
-    "href": "entropia.html",
-    "title": "O que é Entropia?",
+    "objectID": "evento_devday2026.html",
+    "href": "evento_devday2026.html",
+    "title": "OpenAI DevDay 2026",
     "section": "",
-    "text": "A Entropia é um conceito fascinante. Vamos aprender um pouco mais sobre o tema, no contexto da Teoria da Informação?\nEntropia é uma medida da desordem em um sistema. Desordem mesmo, bagunça.\nImagine um quarto arrumado onde tudo está no seu lugar. Com o tempo, se ninguém arrumar, o quarto tende a ficar bagunçado. Essa tendência natural para a desordem é o que chamamos de entropia.\n\nA desordem, bagunça, têm relação com incerteza.\nNum quarto arrumadinho, eu sei que vou encontrar o caderno na mesa da escrivaninha e a calculadora na primeira gaveta. Num quarto todo bagunçado, vai talvez o caderno esteja em cima na gaveta, na mesa, na cama, não sei!\nA beleza é mensurar tudo isso, o que acontece através da fórmula a seguir.\n\\[\nH(X) = -\\sum_{i=1}^{n} p(x_i)\\log_b(p(x_i))\n\\]\nonde:\nH(X) é a entropia da variável aleatória X,\np(xi) é a probabilidade do evento xi,\nlog é o logaritmo na base p (geralmente base 2, resultando em entropia medida em bits).\nVamos fazer um exemplo. No caso do quarto arrumado, vamos ter 100% de certeza de que o caderno estará na mesa da escrivaninha. A entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nPorque o logaritmo de 1 é igual a zero, ou seja, 2^0 = 1.\nA entropia é igual a zero porque tenho certeza de que vou encontrar o caderno lá. Incerteza zero, desordem zero.\nAgora, se o caderno tiver 50% de chance de estar na mesa e 50% de chance de estar na gaveta, a entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nA entropia é igual a 1, que é maior do que tínhamos na situação anterior (zero).\nE daí também notamos para que serve o sinal negativo. Como estamos fazendo log de um número entre 0 e 1 (pois é uma probabilidade), o valor resultante será negativo. E o sinal de menos é para transformar em positivo.\nAgora, se o caderno tiver 25% de chance de estar na mesa e 25% de chance de estar na gaveta, 25% de estar no guarda-roupas e 25% de estar na estante, a entropia será:\n\\[\nH = 4*-0.25*\\log_2(0.25) = 4*0.25*2 = 2\n\\]\nAssim, a entropia é igual a 2.\nComo utilizamos log base 2, a medida da incerteza é em bits. Isso é válido principalmente no contexto de comunicação.\nUm bit assume valor 0 ou 1. É a quantidade de informação necessária para distinguir entre duas possibilidades. Imagine que vou enviar uma mensagem através de um canal ruidoso, vou precisar de mais bits para compensar essa incerteza.\nA entropia não tem um limite máximo de 1, pode assumir qualquer valor positivo. Porque captura a noção de bits (informação) capaz de ser transmitida.\nA entropia da informação é fundamental em áreas como compressão de dados, criptografia e teoria da comunicação.\nQuanto mais imprevisível é uma mensagem, maior é a sua entropia.\nO ruído branco (como os chuviscos de uma TV sintonizada em canal nenhum) é a máxima transmissão de informação. Já uma tela com uma imagem pausada transmite zero informação nova, porque temos correlação = 1 entre o que temos atualmente e o que teremos daqui a um instante de tempo.\nPois bem, senhores, esta é a entropia, que faz parte e muito de nossas vidas!",
+    "text": "Estive no OpenAI DevDay 2026, que ocorreu em São Paulo.\nPontos que achei muito interessantes:",
     "crumbs": [
       "Início",
-      "Machine Learning",
-      "O que é Entropia?"
+      "Livros",
+      "OpenAI DevDay 2026"
     ]
   },
   {
-    "objectID": "entropia.html#o-que-é-entropia",
-    "href": "entropia.html#o-que-é-entropia",
-    "title": "O que é Entropia?",
-    "section": "",
-    "text": "A Entropia é um conceito fascinante. Vamos aprender um pouco mais sobre o tema, no contexto da Teoria da Informação?\nEntropia é uma medida da desordem em um sistema. Desordem mesmo, bagunça.\nImagine um quarto arrumado onde tudo está no seu lugar. Com o tempo, se ninguém arrumar, o quarto tende a ficar bagunçado. Essa tendência natural para a desordem é o que chamamos de entropia.\n\nA desordem, bagunça, têm relação com incerteza.\nNum quarto arrumadinho, eu sei que vou encontrar o caderno na mesa da escrivaninha e a calculadora na primeira gaveta. Num quarto todo bagunçado, vai talvez o caderno esteja em cima na gaveta, na mesa, na cama, não sei!\nA beleza é mensurar tudo isso, o que acontece através da fórmula a seguir.\n\\[\nH(X) = -\\sum_{i=1}^{n} p(x_i)\\log_b(p(x_i))\n\\]\nonde:\nH(X) é a entropia da variável aleatória X,\np(xi) é a probabilidade do evento xi,\nlog é o logaritmo na base p (geralmente base 2, resultando em entropia medida em bits).\nVamos fazer um exemplo. No caso do quarto arrumado, vamos ter 100% de certeza de que o caderno estará na mesa da escrivaninha. A entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nPorque o logaritmo de 1 é igual a zero, ou seja, 2^0 = 1.\nA entropia é igual a zero porque tenho certeza de que vou encontrar o caderno lá. Incerteza zero, desordem zero.\nAgora, se o caderno tiver 50% de chance de estar na mesa e 50% de chance de estar na gaveta, a entropia será:\n\\[\nH = -1 \\log_2(1) = 0\n\\]\nA entropia é igual a 1, que é maior do que tínhamos na situação anterior (zero).\nE daí também notamos para que serve o sinal negativo. Como estamos fazendo log de um número entre 0 e 1 (pois é uma probabilidade), o valor resultante será negativo. E o sinal de menos é para transformar em positivo.\nAgora, se o caderno tiver 25% de chance de estar na mesa e 25% de chance de estar na gaveta, 25% de estar no guarda-roupas e 25% de estar na estante, a entropia será:\n\\[\nH = 4*-0.25*\\log_2(0.25) = 4*0.25*2 = 2\n\\]\nAssim, a entropia é igual a 2.\nComo utilizamos log base 2, a medida da incerteza é em bits. Isso é válido principalmente no contexto de comunicação.\nUm bit assume valor 0 ou 1. É a quantidade de informação necessária para distinguir entre duas possibilidades. Imagine que vou enviar uma mensagem através de um canal ruidoso, vou precisar de mais bits para compensar essa incerteza.\nA entropia não tem um limite máximo de 1, pode assumir qualquer valor positivo. Porque captura a noção de bits (informação) capaz de ser transmitida.\nA entropia da informação é fundamental em áreas como compressão de dados, criptografia e teoria da comunicação.\nQuanto mais imprevisível é uma mensagem, maior é a sua entropia.\nO ruído branco (como os chuviscos de uma TV sintonizada em canal nenhum) é a máxima transmissão de informação. Já uma tela com uma imagem pausada transmite zero informação nova, porque temos correlação = 1 entre o que temos atualmente e o que teremos daqui a um instante de tempo.\nPois bem, senhores, esta é a entropia, que faz parte e muito de nossas vidas!",
+    "objectID": "evento_devday2026.html#reflexões-finais",
+    "href": "evento_devday2026.html#reflexões-finais",
+    "title": "OpenAI DevDay 2026",
+    "section": "Reflexões finais:",
+    "text": "Reflexões finais:\nPensar no agente de IA como se fosse um agente humano. E, em algum momento, vamos confiar nele.\nHá um paralelo entre a IA e a Revolução Industrial, mas ela se parece mais com o Renascimento, por liberar a capacidade humana de criação!\nAgradeço ao time da OpenAI, dos escritórios do Brasil e do exterior, por apresentar os principais avanços dessa tecnologia.",
     "crumbs": [
       "Início",
-      "Machine Learning",
-      "O que é Entropia?"
+      "Livros",
+      "OpenAI DevDay 2026"
     ]
   },
   {
