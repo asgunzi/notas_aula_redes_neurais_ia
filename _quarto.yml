@@ -29,6 +29,7 @@ website:
           contents:
             - href: entropia.qmd
             - href: cross_entropy.qmd
+            - href: ml_softmax.qmd
 
         - section: "Livros"
           contents:
