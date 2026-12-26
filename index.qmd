@@ -14,4 +14,6 @@ Tópicos:
 - Machine Learning
 - Livros
 
+Utilize o menu à esquerda para navegar pelo conteúdo.
+
 Vou adicionando mais notas ao longo do tempo, fique ligado!

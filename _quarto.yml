@@ -24,6 +24,8 @@ website:
           contents:
             - href: mechanical_turk.qmd
             - href: historia_overfitting.qmd
+            - href: historia_lei_Amara.qmd
+            - href: historia_drucker_retorno.qmd
           
         - section: "Machine Learning"
           contents:
