@@ -33,6 +33,10 @@ website:
             - href: cross_entropy.qmd
             - href: ml_softmax.qmd
 
+        - section: "Projetos ilustrativos"
+          contents:
+            - href: projeto_trocar_face.qmd
+
         - section: "Livros"
           contents:
             - href: livro_hassabis.qmd
