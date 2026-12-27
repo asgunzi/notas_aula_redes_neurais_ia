@@ -36,6 +36,7 @@ website:
         - section: "Projetos ilustrativos"
           contents:
             - href: projeto_trocar_face.qmd
+            - href: projeto_stable_diff.qmd
 
         - section: "Livros"
           contents:
