@@ -336,16 +336,16 @@ window.Quarto = {
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Nesta página</h2>
    
-  <ul class="incremental">
+  <ul>
   <li><a href="#o-inverno-e-a-primavera-da-inteligência-artificial" id="toc-o-inverno-e-a-primavera-da-inteligência-artificial" class="nav-link active" data-scroll-target="#o-inverno-e-a-primavera-da-inteligência-artificial">O inverno e a primavera da Inteligência Artificial</a>
-  <ul class="incremental collapse">
+  <ul class="collapse">
   <li><a href="#hardware" id="toc-hardware" class="nav-link" data-scroll-target="#hardware">1 – Hardware</a>
-  <ul class="incremental collapse">
+  <ul class="collapse">
   <li><a href="#lei-de-moore" id="toc-lei-de-moore" class="nav-link" data-scroll-target="#lei-de-moore">1.1 – Lei de Moore</a></li>
   <li><a href="#gpu" id="toc-gpu" class="nav-link" data-scroll-target="#gpu">1.2 – GPU</a></li>
   </ul></li>
   <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">2 – Software</a>
-  <ul class="incremental collapse">
+  <ul class="collapse">
   <li><a href="#erros-numéricos" id="toc-erros-numéricos" class="nav-link" data-scroll-target="#erros-numéricos">2.1 – Erros numéricos</a></li>
   <li><a href="#novos-truques" id="toc-novos-truques" class="nav-link" data-scroll-target="#novos-truques">2.2 – Novos truques</a></li>
   <li><a href="#poderosos-pacotes-open-source" id="toc-poderosos-pacotes-open-source" class="nav-link" data-scroll-target="#poderosos-pacotes-open-source">2.3 – Poderosos pacotes Open Source</a></li>
@@ -384,7 +384,7 @@ window.Quarto = {
 <p>Achei decepcionante, à época. As redes pareciam mais uma curiosidade, com pouca aplicação prática, do que algo realmente útil.</p>
 <p><img src="./images/redeneural.jpg" class="img-fluid"></p>
 <p>Alguns motivos:</p>
-<ul class="incremental">
+<ul>
 <li>Só conseguíamos criar redes de três, cinco camadas, com poucos neurônios por camada (<em>shallow network</em>)</li>
 <li>Aplicações restritas à interpolação de funções</li>
 <li>O software Estatística tinha algo pronto para redes pequenas. Qualquer aplicação mais complexa, seria necessário pegar toda a matemática e implementar do zero.</li>
@@ -397,7 +397,7 @@ window.Quarto = {
 <p>A maior parte dos conceitos, como o neurônio artificial, a função de ativação, <em>backpropagation</em>, já existia desde a década de 70, e não tinham mudado nada.</p>
 <p>Como a IA saiu do inverno para a primavera que vivenciamos nos dias de hoje?</p>
 <p>Aponto para três tópicos principais:</p>
-<ul class="incremental">
+<ul>
 <li>Hardware</li>
 <li>Software</li>
 <li>Dados</li>
@@ -439,7 +439,7 @@ window.Quarto = {
 <section id="novos-truques" class="level3">
 <h3 class="anchored" data-anchor-id="novos-truques">2.2 – Novos truques</h3>
 <p>Com o uso das redes neurais, um arsenal de novas técnicas foi sendo incorporado. Algumas:</p>
-<ul class="incremental">
+<ul>
 <li><strong>Convolutional neural network:</strong> é uma camada de rede neural que funciona como uma janela deslizante – esta técnica performou melhor que todos os algoritmos de classificação comuns da época em reconhecimento de escrita</li>
 <li><strong>ReLU:</strong> é uma função de ativação extremamente simples (<span class="math inline">\(= x\)</span> se maior que zero, <span class="math inline">\(0\)</span> se menor), porém, acrescenta uma não-linearidade interessante, que ajuda no problema do gradiente acima</li>
 <li><strong>Dropout:</strong> a fim de deixar a rede mais robusta, a cada rodada parte da informação é “jogada fora”. É como ler o mesmo livro várias vezes, porém a cada vez tirando algumas palavras por página – cada treinamento é mais difícil, porém a capacidade de generalização final acaba ficando maior.</li>
