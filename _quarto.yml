@@ -37,6 +37,7 @@ website:
           contents:
             - href: projeto_trocar_face.qmd
             - href: projeto_stable_diff.qmd
+            - href: projeto_clone_voz.qmd
 
         - section: "Livros"
           contents:
