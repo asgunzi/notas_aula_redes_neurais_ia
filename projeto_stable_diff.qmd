@@ -10,21 +10,38 @@ O stable diffusion é um pacote popular de geração de imagens.
 
 Código em [https://github.com/asgunzi/stable_diffusion_images](https://github.com/asgunzi/stable_diffusion_images)
 
-Esta é a versão mais simples possível.
+Esta é a versão mais simples possível, com Stable Diffusion Openvino 1.5.
+
 
 Seguem alguns resultados.
 
-![](./images/elephant_mountain_1.png)
+![Elephant in montain](./images/elephant_mountain_1.png)
 
-![](./images/astronauta.png)
+![astronaut, afremov style](./images/astronauta.png)
 
-![](./images/greek_philosopher_river_0.png)
+![Greek philosopher in river, afremov style](./images/greek_philosopher_river_0.png)
 
-![](./images/iron_man_wolverine_1.png)
+![Wolverine and iron man, Marvel comics style](./images/iron_man_wolverine_1.png)
 
-![](./images/extraterrestrial_tokyO_1.png)
+![Extraterrestrials in Tokyo](./images/extraterrestrial_tokyO_1.png)
 
-![](./images/extraterrestrial_dog_0.png)
+![Extraterrestrial dog](./images/extraterrestrial_dog_0.png)
 
+
+Agora com Stable Diffusion Juggernaut, uma versão mais avançada, que cabe na memória do meu notebook (16 gB).
+
+
+
+![Library in the clouds](./images/library_clouds.png)
+
+Note que a imagem é muito melhor.
+
+![Dog in spacesuit](./images/dog_spacesuit_0.png)
+
+![Wolverine and iron man, Marvel comics style](./images/wolverine_ironMan.png)
+
+![Greek philosopher in river](./images/greek_philos_river.png)
 
 É claro que a geração de imagens está alguns anos atrás dos modelos de IA de ponta. Também é possível escolher modelos mais avançados, que vão necessitar de hardware mais poderoso. Pelo menos, é de graça, e evolui também com o tempo!
+
+
