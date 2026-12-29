@@ -24,4 +24,7 @@ Seguem alguns resultados.
 
 ![](./images/extraterrestrial_tokyO_1.png)
 
-É claro que a geração de imagens está alguns anos atrás dos modelos de IA de ponta. Pelo menos, é de graça, e evolui também com o tempo!
+![](./images/extraterrestrial_dog_0.png)
+
+
+É claro que a geração de imagens está alguns anos atrás dos modelos de IA de ponta. Também é possível escolher modelos mais avançados, que vão necessitar de hardware mais poderoso. Pelo menos, é de graça, e evolui também com o tempo!
